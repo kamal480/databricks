@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    runNoteBook:
+      name: runNoteBook
+      tasks:
+        - task_key: runNotebook
+          notebook_task:
+            notebook_path: /Workspace/Users/databricksdatabricks105@gmail.com/.bundle/devbricks/dev/files/src/notbooks/notebook.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
